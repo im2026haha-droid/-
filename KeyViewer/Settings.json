@@ -1,0 +1,25 @@
+{
+  "Lang": "ko-KR",
+  "ActiveProfiles": [
+    {
+      "Name": "지퍼의옛날키뷰어",
+      "Active": false
+    },
+    {
+      "Name": "지퍼의옛날키뷰어",
+      "Active": false
+    },
+    {
+      "Name": "차현준의키뷰어",
+      "Active": false
+    },
+    {
+      "Name": "차현준의키뷰어수정",
+      "Active": true
+    }
+  ],
+  "UseLegacyTheme": false,
+  "UseTooltip": true,
+  "UseWindowsAsyncInput": true,
+  "PollingRate": "1000"
+}

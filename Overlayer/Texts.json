@@ -1,0 +1,907 @@
+[
+  {
+    "Active": true,
+    "Drag": false,
+    "Name": "1",
+    "Font": "C:\\Users\\user\\Downloads\\NEXON_Maplestory\\OTF\\Maplestory OTF Bold.otf",
+    "PlayingText": "<color=#{FOHex}>{Overloads}</color> <color=#{TEHex}>{CTE}</color> <color=#{VEHex}>{CVE}</color> <color=#{EPHex}>{CEP}</color> <color=#{PHex}>{CP}</color> <color=#{LPHex}>{CLP}</color> <color=#{VLHex}>{CVL}</color> <color=#{TLHex}>{CTL}</color> <color=#{FMHex}>{MissCount}</color>",
+    "NotPlayingText": "",
+    "FontSize": 27.6805573,
+    "OutlineWidth": 0.0,
+    "LineSpacing": -25.0,
+    "LineSpacingAdj": 25.0,
+    "ShadowDilate": 0.0,
+    "ShadowSoftness": 0.5,
+    "TextColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "topRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "OutlineColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "ShadowColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "Scale": [
+      1.0,
+      1.0
+    ],
+    "Position": [
+      0.5,
+      0.0175
+    ],
+    "Pivot": [
+      0.5,
+      0.5
+    ],
+    "ShadowOffset": [
+      0.5,
+      -0.5
+    ],
+    "Rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Alignment": "Center",
+    "EnableFallbackFonts": false,
+    "FallbackFonts": [
+      null
+    ]
+  },
+  {
+    "Active": true,
+    "Drag": false,
+    "Name": "2",
+    "Font": "C:\\Users\\user\\Downloads\\Paperlogy-1.001\\Paperlogy-9Black.ttf",
+    "PlayingText": "Combo",
+    "NotPlayingText": "",
+    "FontSize": 56.15278,
+    "OutlineWidth": 0.0,
+    "LineSpacing": -25.0,
+    "LineSpacingAdj": 25.0,
+    "ShadowDilate": 0.0,
+    "ShadowSoftness": 0.5,
+    "TextColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "topRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "OutlineColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "ShadowColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "Scale": [
+      1.0,
+      1.0
+    ],
+    "Position": [
+      0.5,
+      0.8923611
+    ],
+    "Pivot": [
+      0.5,
+      0.5
+    ],
+    "ShadowOffset": [
+      0.5,
+      -0.5
+    ],
+    "Rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Alignment": "Center",
+    "EnableFallbackFonts": false,
+    "FallbackFonts": [
+      null
+    ]
+  },
+  {
+    "Active": true,
+    "Drag": false,
+    "Name": "3",
+    "Font": "C:\\Users\\user\\Downloads\\Paperlogy-1.001\\Paperlogy-9Black.ttf",
+    "PlayingText": "{Combo}",
+    "NotPlayingText": "",
+    "FontSize": 66.56944,
+    "OutlineWidth": 0.0,
+    "LineSpacing": -25.0,
+    "LineSpacingAdj": 25.0,
+    "ShadowDilate": 0.0,
+    "ShadowSoftness": 0.5,
+    "TextColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "topRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "OutlineColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "ShadowColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "Scale": [
+      1.0,
+      1.0
+    ],
+    "Position": [
+      0.5,
+      0.8334722
+    ],
+    "Pivot": [
+      0.5,
+      0.5
+    ],
+    "ShadowOffset": [
+      0.5,
+      -0.5
+    ],
+    "Rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Alignment": "Center",
+    "EnableFallbackFonts": false,
+    "FallbackFonts": [
+      null
+    ]
+  },
+  {
+    "Active": true,
+    "Drag": false,
+    "Name": "4",
+    "Font": "C:\\Users\\user\\Downloads\\NEXON_Maplestory\\OTF\\Maplestory OTF Bold.otf",
+    "PlayingText": "BPM l {TileBpm:1}\nCBPM l {CurBpm:1}\nKPS l {RecKPS:2}",
+    "NotPlayingText": "",
+    "FontSize": 33.23611,
+    "OutlineWidth": 0.0,
+    "LineSpacing": -25.0,
+    "LineSpacingAdj": 25.0,
+    "ShadowDilate": 0.0,
+    "ShadowSoftness": 0.5,
+    "TextColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "topRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "OutlineColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "ShadowColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "Scale": [
+      1.0,
+      1.0
+    ],
+    "Position": [
+      0.493055552,
+      0.944583356
+    ],
+    "Pivot": [
+      1.0,
+      0.5
+    ],
+    "ShadowOffset": [
+      0.5,
+      -0.5
+    ],
+    "Rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Alignment": "Right",
+    "EnableFallbackFonts": false,
+    "FallbackFonts": [
+      null
+    ]
+  },
+  {
+    "Active": true,
+    "Drag": false,
+    "Name": "5",
+    "Font": "C:\\Users\\user\\Downloads\\NEXON_Maplestory\\OTF\\Maplestory OTF Bold.otf",
+    "PlayingText": "Progress l {Progress:2}\nXAccuracy l {XAccuracy:2}\n음악 시간 l {CurMinute:2}:{CurSecond}~{TotalMinute}:{TotalSecond:2}",
+    "NotPlayingText": "",
+    "FontSize": 32.5416679,
+    "OutlineWidth": 0.0,
+    "LineSpacing": -25.0,
+    "LineSpacingAdj": 25.0,
+    "ShadowDilate": 0.0,
+    "ShadowSoftness": 0.5,
+    "TextColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "topRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomLeft": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottomRight": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "OutlineColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "ShadowColor": {
+      "gradientEnabled": false,
+      "topLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "topRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomLeft": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "bottomRight": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "status": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "topRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomLeftStatus": {
+        "Expanded": false,
+        "Enabled": true
+      },
+      "bottomRightStatus": {
+        "Expanded": false,
+        "Enabled": true
+      }
+    },
+    "Scale": [
+      1.0,
+      1.0
+    ],
+    "Position": [
+      0.5069444,
+      0.9515277
+    ],
+    "Pivot": [
+      0.0,
+      0.5
+    ],
+    "ShadowOffset": [
+      0.5,
+      -0.5
+    ],
+    "Rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Alignment": "Left",
+    "EnableFallbackFonts": false,
+    "FallbackFonts": [
+      null
+    ]
+  }
+]

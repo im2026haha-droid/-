@@ -1,0 +1,28 @@
+{
+  "DisableLogo": false,
+  "Lang": "ko-KR",
+  "FPSUpdateRate": 100.0,
+  "FrameTimeUpdateRate": 100.0,
+  "SystemTagUpdateRate": 100,
+  "LegacyTheme": false,
+  "MovingManEditor": true,
+  "ColorRangeEditor": true,
+  "EasedValueEditor": true,
+  "AutoUpdate": false,
+  "AutoUpdateBeta": false,
+  "Tooltip": true,
+  "AutoPivot": true,
+  "ShowTextNameAsDisplayText": true,
+  "UiMode": "Simple",
+  "IncludeReferences": true,
+  "SafeCommandParse": true,
+  "FileAttempt": false,
+  "AdofaiFont": {
+    "name": "Default",
+    "lineSpacing": 1.0,
+    "fontScale": 0.5
+  },
+  "ChangeFont": false,
+  "ShowTrueAutoJudgment": false,
+  "IsFirstEg": true
+}

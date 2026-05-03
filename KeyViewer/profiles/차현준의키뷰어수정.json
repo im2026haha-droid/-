@@ -1,0 +1,4337 @@
+{
+  "Keys": [
+    {
+      "Count": 14894,
+      "Code": "Tab",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -7.49999952
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.6,
+              0.6
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              7.4
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.55,
+              0.55
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.8
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            0.0,
+            -52.5
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                -41.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.95,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 18951,
+      "Code": "Alpha1",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -7.49999952
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.6,
+              0.6
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              7.4
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.55,
+              0.55
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.8
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            0.0,
+            -52.5
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                -41.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.95,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 27132,
+      "Code": "Alpha2",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -7.49999952
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.6,
+              0.6
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              7.4
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.55,
+              0.55
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.8
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            0.0,
+            -52.5
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                -41.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.95,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 36475,
+      "Code": "E",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -7.49999952
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.6,
+              0.6
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              7.4
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.55,
+              0.55
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.8
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            0.0,
+            -52.5
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                -41.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.95,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 44110,
+      "Code": "P",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -7.49999952
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.6,
+              0.6
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              7.4
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.55,
+              0.55
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.8
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            0.0,
+            -52.5
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                -41.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.95,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 31980,
+      "Code": "Equals",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -7.49999952
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.6,
+              0.6
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              7.4
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.55,
+              0.55
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.8
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            0.0,
+            -52.5
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                -41.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.95,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 22984,
+      "Code": "Backspace",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {
+        "Released": "Back"
+      },
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -7.49999952
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.5,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              7.4
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.55,
+              0.55
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.8
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            0.0,
+            -52.5
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                -41.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.95,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 15971,
+      "Code": "Backslash",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -7.49999952
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.6,
+              0.6
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              7.4
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.55,
+              0.55
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.8
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            0.0,
+            -52.5
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                -41.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.95,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 6283,
+      "Code": "CapsLock",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -18.7499981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              22.4999981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.5,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -800.0,
+            -150.0
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                12.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.8,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                0.0,
+                0.20714283,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 6081,
+      "Code": "LeftShift",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -18.7499981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              22.4999981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.5,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -800.0,
+            -150.0
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                12.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.8,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                0.0,
+                0.20714283,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 7995,
+      "Code": "C",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -18.7499981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              22.4999981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.5,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -800.0,
+            -150.0
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                12.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.8,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                0.0,
+                0.20714283,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 13814,
+      "Code": "Space",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -18.7499981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              22.4999981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.5,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -800.0,
+            -150.0
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                12.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.8,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                0.0,
+                0.20714283,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 11382,
+      "Code": "Comma",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -18.7499981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              22.4999981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.5,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -800.0,
+            -150.0
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                12.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.8,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                0.0,
+                0.20714283,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 8716,
+      "Code": "Period",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -18.7499981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              22.4999981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.5,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -800.0,
+            -150.0
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                12.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.8,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                0.0,
+                0.20714283,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 8238,
+      "Code": "H",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -18.7499981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              22.4999981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.5,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -800.0,
+            -150.0
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                12.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.8,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                0.0,
+                0.20714283,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 8180,
+      "Code": "Return",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {},
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -18.7499981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              22.4999981
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.5,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              1.0,
+              0.5
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -800.0,
+            -150.0
+          ]
+        }
+      },
+      "RainEnabled": true,
+      "Rain": {
+        "Speed": {
+          "Released": 500.0
+        },
+        "Length": {
+          "Released": 500.0
+        },
+        "Softness": {
+          "Released": 0
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {
+            "Offset": {
+              "Released": [
+                0.0,
+                12.0
+              ]
+            },
+            "Scale": {
+              "Released": [
+                0.8,
+                1.0
+              ]
+            }
+          },
+          "Color": {
+            "Released": {
+              "topLeft": [
+                0.0,
+                0.20714283,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 6964,
+      "Code": "None",
+      "DummyName": "KPS",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {
+        "Released": "{CurKPS}"
+      },
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              -147.0,
+              -251.25
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              106.666664,
+              -176.0
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.6,
+              0.6
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -214.0
+            ]
+          },
+          "Scale": {
+            "Released": [
+              4.0,
+              0.35
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -1450.0,
+            2.6
+          ]
+        }
+      },
+      "RainEnabled": false,
+      "Rain": {
+        "Speed": {
+          "Released": 400.0
+        },
+        "Length": {
+          "Released": 400.0
+        },
+        "Softness": {
+          "Released": 100
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {},
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    },
+    {
+      "Count": 6964,
+      "Code": "None",
+      "DummyName": "Total",
+      "Font": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\A Dance of Fire and Ice\\Mods\\KeyViewer\\profiles\\References\\Fonts\\Maplestory OTF Bold.otf",
+      "UpdateTextAlways": true,
+      "EnableCountText": true,
+      "EnableOutlineImage": true,
+      "DoNotScaleText": true,
+      "TextFontSize": 75.0,
+      "CountTextFontSize": 50.0,
+      "Text": {},
+      "CountText": {
+        "Released": "{Count}"
+      },
+      "Background": {},
+      "Outline": {},
+      "TextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              -147.0,
+              -251.25
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.4,
+              0.4
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "CountTextConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              106.666664,
+              -176.0
+            ]
+          },
+          "Scale": {
+            "Released": [
+              0.6,
+              0.6
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundConfig": {
+        "VectorConfig": {
+          "Offset": {
+            "Released": [
+              0.0,
+              -214.0
+            ]
+          },
+          "Scale": {
+            "Released": [
+              4.0,
+              0.35
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              0.0,
+              0.0,
+              0.0,
+              0.4
+            ]
+          },
+          "Pressed": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "OutlineConfig": {
+        "VectorConfig": {
+          "Scale": {
+            "Released": [
+              0.0,
+              0.0
+            ],
+            "ReleasedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            },
+            "PressedEase": {
+              "Ease": "OutQuad",
+              "Duration": 0.1
+            }
+          }
+        },
+        "Color": {
+          "Released": {
+            "topLeft": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "PressedEase": {
+            "Ease": "Unset",
+            "Duration": 0.0
+          }
+        }
+      },
+      "BackgroundRoundness": 0.0,
+      "OutlineRoundness": 0.0,
+      "BackgroundBlurConfig": {
+        "Spacing": 2.0,
+        "Vibrancy": 0.3
+      },
+      "VectorConfig": {
+        "Offset": {
+          "Released": [
+            -1150.0,
+            2.6
+          ]
+        }
+      },
+      "RainEnabled": false,
+      "Rain": {
+        "Speed": {
+          "Released": 400.0
+        },
+        "Length": {
+          "Released": 400.0
+        },
+        "Softness": {
+          "Released": 100
+        },
+        "PoolSize": 32,
+        "Roundness": 0.0,
+        "ObjectConfig": {
+          "VectorConfig": {},
+          "Color": {
+            "Released": {
+              "topLeft": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            "PressedEase": {
+              "Ease": "Unset",
+              "Duration": 0.0
+            }
+          }
+        },
+        "RainImages": [],
+        "ImageDisplayMode": "Sequential",
+        "Direction": "Up"
+      }
+    }
+  ],
+  "ViewOnlyGamePlay": false,
+  "LimitNotRegisteredKeys": false,
+  "ResetOnStart": false,
+  "KeySpacing": 0.0,
+  "VectorConfig": {
+    "Offset": {
+      "Released": [
+        -422.0,
+        -190.0
+      ]
+    },
+    "Scale": {
+      "Released": [
+        0.597,
+        0.55
+      ]
+    }
+  },
+  "KPSUpdateRate": 1000
+}
